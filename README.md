@@ -19,13 +19,13 @@ Weekly assignments from my machine-learning course, from the first questions abo
 | 1 | What machine learning is, where it is used | - |
 | 2 | Data types, choosing features for a prediction problem | - |
 | 3 | First look at datasets, `if` exercises | House prices, healthcare, employees |
-| 4 | Filling missing values with mean, mode, median or a fixed value | Employees, healthcare |
+| 4 | Filling missing values with mean, mode, median or a fixed value | Employees |
 | 5 | One-hot and label encoding | Air quality |
 | 6 | Mid-course exam: supervised ML theory + Python + ML coding | Water potability |
 | 7 | Loop exercises, 5 ways to handle missing values, encoding | Water potability, employees |
 | 8 | Cleaning, encoding and scaling (3 scalers) | House prices, air quality |
 | 9 | Preprocessing practice, nested `if` and list comprehension exercises | Chicken meat freshness, college placement |
-| 10 | First model training: train/test split, Logistic Regression | Wine quality |
+| 10 | First model training: predicting wine `quality` with Logistic Regression | Wine quality |
 | 11 | Train, predict and evaluate: Logistic and Linear Regression | `classification_df.csv`, wine quality |
 | Extra | yfinance tutorial notebook: stock data and candlestick charts (`colab/`) | Yahoo Finance |
 
@@ -47,16 +47,16 @@ colab/              # extra notebooks made in Google Colab
 ## How to run
 
 ```bash
-pip install pandas scikit-learn jupyter
+pip install "pandas<3" scikit-learn jupyter
 jupyter notebook
 ```
 
-The notebooks read CSV files from their own folder, so put the file next to the notebook before running it:
+pandas 3 stores text columns with a new type, so the `dtype=='object'` checks in these notebooks need pandas 2.
 
-- **In this repo** (`TASKS/3-Task/`): `house_prices_dataset reg.csv`, `healthcare_dataset.csv`, `Employers_data reg.csv`. Lessons 4, 7 and 8 use some of them too.
-- **Not in this repo:** `air_quality_dataset.csv`, `water_potability.csv`, `chicken_meat_freshness.csv`, `CollegePlacement.csv`, `WineQT.csv`, `classification_df.csv`.
+- **CSV files in this repo** (`TASKS/3-Task/`): `house_prices_dataset reg.csv`, `healthcare_dataset.csv`, `Employers_data reg.csv`. Lessons 3, 4, 7 and 8 read them from there.
+- **CSV files not in this repo:** `air_quality_dataset.csv` (lessons 5, 8), `water_potability.csv` (6, 7), `chicken_meat_freshness.csv` and `CollegePlacement.csv` (9), `WineQT.csv` (10, 11), `classification_df.csv` (11). Put the file next to the notebook before running it.
 
-`TASKS/3-Task/data_tanishuv.ipynb` loads the house prices file from a Windows path; change it to the file name. For the `colab/` notebook, also run `pip install yfinance mplfinance pandas_datareader`.
+The `colab/` notebook installs its own packages and needs internet access.
 
 ## Next project
 
