@@ -33,7 +33,7 @@ Weekly assignments from my machine-learning course, from the first questions abo
 
 | Model | Target | Test result |
 |---|---|---|
-| Logistic Regression | `rank-type` (6 classes) | accuracy 0.62 |
+| Logistic Regression | contest `rank-type` (8 classes, 6 of them in the test set) | accuracy 0.62 |
 | Linear Regression | wine `pH` | R² 0.73, MSE 0.008 (scaled features) |
 
 ## Structure
@@ -56,7 +56,7 @@ The notebooks read CSV files from their own folder, so put the file next to the 
 - **In this repo** (`TASKS/3-Task/`): `house_prices_dataset reg.csv`, `healthcare_dataset.csv`, `Employers_data reg.csv`. Lessons 4, 7 and 8 use some of them too.
 - **Not in this repo:** `air_quality_dataset.csv`, `water_potability.csv`, `chicken_meat_freshness.csv`, `CollegePlacement.csv`, `WineQT.csv`, `classification_df.csv`.
 
-`TASKS/3-Task/data_tanishuv.ipynb` loads the house prices file from a Windows path; change it to the file name. The `colab/` notebook installs yfinance and mplfinance itself and also needs `pandas_datareader`.
+`TASKS/3-Task/data_tanishuv.ipynb` loads the house prices file from a Windows path; change it to the file name. For the `colab/` notebook, also run `pip install yfinance mplfinance pandas_datareader`.
 
 ## Next project
 
